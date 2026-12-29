@@ -1,6 +1,6 @@
 # Software Developer | Full-Stack | NodeJS
 
-📞 +964 7723424247 | ✉️ mohammedbusiness1099@gmail.com  
+[📞 Phone](+9647723424247) | [✉️ Email](mohammedbusiness1099@gmail.com)
 🌐 [Portfolio](https://m-sinan.netlify.app) | 🐱 [GitHub](https://github.com/mohammmedsinan) | 🔗 [LinkedIn](https://www.linkedin.com/in/msinan1/)
 
 ---
